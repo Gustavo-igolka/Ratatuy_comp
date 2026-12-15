@@ -5,7 +5,7 @@ import math
 import os
 
 APP_DIR = os.path.dirname(os.path.abspath(__file__))
-IMAGE_PATH = os.path.join(APP_DIR, "ratatuy.png")
+IMAGE_PATH = os.path.join(APP_DIR, "lv_0_20261215142343.png")
 
 class RatatuyPet:
     def __init__(self, root):
@@ -109,7 +109,7 @@ if __name__ == "__main__":
     if not os.path.exists(IMAGE_PATH):
         root = tk.Tk()
         root.withdraw()
-        messagebox.showerror("Рататуй", "Рядом с программой не найден ratatuy.png")
+        messagebox.showerror("Рататуй", "Рядом с программой не найден lv_0_20261215142343.png")
     else:
         root = tk.Tk()
         RatatuyPet(root)
