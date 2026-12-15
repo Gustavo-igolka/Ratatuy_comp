@@ -152,9 +152,8 @@ class RatatuyPet:
         self.phase += 2.0
 
     def double_click(self, event=None):
+        # Double-click reaction is visual only; never modify the saved size.
         self.phase += 2.5
-        self.resize(1.08)
-        self.root.after(300, lambda: self.resize(1 / 1.08))
 
     def resize(self, factor):
         self.scale = min(0.80, max(0.08, self.scale * factor))
