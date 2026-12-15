@@ -21,7 +21,6 @@ A small, silent desktop companion for Windows, built with Python, Tkinter and Pi
 ## Setup
 
 1. Download or clone this repository.
-2. Place the character artwork in the project folder as `ratatuy.png`.
 3. Run `start.bat`.
 
 Manual setup: `py -3 -m pip install -r requirements.txt`, then `py -3 ratatuy.py`.
@@ -37,6 +36,6 @@ Manual setup: `py -3 -m pip install -r requirements.txt`, then `py -3 ratatuy.py
 ## Files
 
 - `ratatuy.py` — application source
-- `ratatuy.png` — required character image (not yet included in this repository)
+- `lv_0_20261215142343.png` — character image used by the application
 - `requirements.txt` — Python dependencies
 - `start.bat` — Windows launcher
