@@ -31,6 +31,7 @@ Manual setup: `py -3 -m pip install -r requirements.txt`, then `py -3 ratatuy.py
 - Hold left mouse button and drag: move
 - Right-click: open menu
 - Double-click: small size pulse
+- Right-click menu: choose a size preset or adjust size in 10% steps
 - Escape: exit
 
 ## Files
